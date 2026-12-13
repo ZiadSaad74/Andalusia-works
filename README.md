@@ -68,6 +68,8 @@ Due to low-quality input data (missing values, free-text fields), a proposal was
 - Manual System Dependency:
 The current data pipeline is manually maintained through a SharePoint Excel sheet. The importance of CRM integration was discussed to make the system more dynamic and scalable.
 
+- Model is accessed by this link: https://intern-form.streamlit.app/
+
 **Preprocessing Steps**:
 
 - Data Cleaning:
